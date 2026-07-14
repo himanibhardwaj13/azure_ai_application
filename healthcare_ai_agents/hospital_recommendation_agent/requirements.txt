@@ -1,0 +1,1 @@
+azure-ai-openai==1.0.0

@@ -1,0 +1,11 @@
+# Shared dependencies across all agents
+requests==2.31.0
+python-dotenv==1.0.1
+
+# Azure SDKs (common)
+azure-identity==1.16.0
+azure-keyvault-secrets==4.7.0
+
+# Testing
+pytest==8.2.0
+

@@ -1,0 +1,17 @@
+{
+  "agents": [
+    {
+      "name": "hospital_discovery_agent",
+      "endpoint": "/api/hospital-discovery-agent",
+      "services": [
+        "MapsService",
+        "SearchService"
+      ]
+    },
+    {
+      "name": "hospital_recommendation_agent",
+      "endpoint": "/api/hospital_recommendation_agent",
+      "services": []
+    }
+  ]
+}

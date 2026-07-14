@@ -1,0 +1,2 @@
+# Hospital Discovery Agent specific dependencies
+azure-search-documents==11.4.0
